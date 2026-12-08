@@ -75,7 +75,7 @@ data Vehicle.CSV;
 		Vtype=2;
 	else if find(Vclass, "Mid")then
 		Vtype=3;
-	else if find(Vclass, "small") or find(Vclass, "Compact")or find(Vclass, "two") 
+	else if find(Vclass, "small", "i") or find(Vclass, "Compact", "i")or find(Vclass, "two", "i") 
 		then
 			Vtype=4;
 	else if find(Vclass, "Standard") then
